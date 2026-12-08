@@ -6,6 +6,11 @@ It validates expected SHA-256, version and local license-review records,
 records ownership, and supports rollback. It does not load a DLL, install a
 driver, certify license rights, or prove neural rendering. Use it only on an
 application and files you control. No runtime binaries or game files are included.
+### Try it without touching an installed app
+
+Run the included Node.js tests first. They exercise staging, inspection, and rollback against local fixtures, without needing a game or downloading any vendor binaries. Then use the [quick start](#quick-start) with files you control.
+
+This is a packaging and rollback tool. The tests check the offline workflow, not whether an installed runtime renders or performs as expected.
 
 ## Quick start
 
